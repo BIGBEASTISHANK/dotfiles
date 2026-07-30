@@ -3,7 +3,7 @@
 # Metadata
 echo "---"
 echo "Created by: BIGBEASTISHANK"
-echo "Version 5.7.4 - Auto Installer"
+echo "Version 5.7.5 - Auto Installer"
 echo "---"
 sleep 2
 
@@ -204,7 +204,7 @@ install_extra_packages() {
     local extras=(
         "discord" "virtualbox" "virtualbox-host-modules-arch" "anytype-bin"
         "kdenlive" "audacity" "signal-desktop" "blender" "obs-studio" "docker"
-        "simplescreenrecorder" "vlc" "stacer-bin" "gnome-text-editor" "xournalpp"
+        "simplescreenrecorder" "vlc" "vlc-plugin-ffmpeg" "vlc-plugin-gstreamer" "stacer-bin" "gnome-text-editor" "xournalpp"
         "hourglass" "eog" "proton-vpn-gtk-app" "file-roller" "vscodium-bin" "yarn"
         "visual-studio-code-bin" "cava" "nvidia" "nvidia-settings" "nvidia-utils"
         "optimus-manager-qt-git" "gparted" "scrcpy" "veracrypt" "ventoy-bin"
