@@ -35,12 +35,12 @@ These dotfiles serve as a complete system configuration setup for Arch Linux use
 
 ### 📦 Install Script
 
-**Current Version:** `5.7.5 - Auto Installer`
+**Current Version:** `5.7.6 - Auto Installer`
 
 ```bash
 git clone https://github.com/BIGBEASTISHANK/dotfiles
 cd dotfiles
-echo 4c8d8b04c502af9126547f7b5bf45f51708c5b455e0cc383bd3639a00236a46c syscopy.sh | sha256sum -c
+echo 90acfccab2467157eee6a390c90d4780eaee6342dd5c4edd72c92eb976525d4d syscopy.sh | sha256sum -c
 chmod +x ./syscopy.sh
 ./syscopy.sh --install-extras=false
 ```
