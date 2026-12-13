@@ -3,7 +3,7 @@
 # Metadata
 echo "---"
 echo "Created by: BIGBEASTISHANK"
-echo "Version 5.7.6 - Auto Installer"
+echo "Version 5.7.7 - Auto Installer"
 echo "---"
 sleep 2
 
@@ -208,7 +208,7 @@ install_extra_packages() {
         "hourglass" "eog" "proton-vpn-gtk-app" "file-roller" "vscodium-bin" "yarn"
         "visual-studio-code-bin" "cava" "nvidia" "nvidia-settings" "nvidia-utils"
         "optimus-manager-qt-git" "gparted" "scrcpy" "veracrypt" "ventoy-bin"
-        "onlyoffice-bin" "libreoffice-fresh" "localsend"
+        "onlyoffice-bin" "libreoffice-fresh" "localsend" "fluent-reader-bin"
     )
 
     for pkg in "${extras[@]}"; do
