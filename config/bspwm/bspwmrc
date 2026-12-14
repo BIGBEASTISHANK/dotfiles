@@ -118,3 +118,6 @@ signal-desktop &
 
 pkill anytype
 anytype &
+
+pkill fluent-reader
+fluent-reader &
